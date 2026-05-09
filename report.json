@@ -1,0 +1,105 @@
+{
+    "summary": {
+        "total_patents": 10000
+    },
+    "top_inventors": [
+        {
+            "name": "Yi Huang",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Xiaoxia Zhang",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Roderick A. Hyde",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Ming Chen",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Kia Silverbrook",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Jun Wang",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Chih-Han Lin",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Bartley K. Andre",
+            "patent_count": 3,
+            "inventor_rank": 1
+        },
+        {
+            "name": "Yutaka Nakai",
+            "patent_count": 2,
+            "inventor_rank": 9
+        },
+        {
+            "name": "Young-ki Hong",
+            "patent_count": 2,
+            "inventor_rank": 9
+        }
+    ],
+    "top_companies": [
+        {
+            "company_name": "SAMSUNG DISPLAY CO., LTD.",
+            "patent_count": 191
+        },
+        {
+            "company_name": "International Business Machines Corporation",
+            "patent_count": 184
+        },
+        {
+            "company_name": "CANON KABUSHIKI KAISHA",
+            "patent_count": 111
+        },
+        {
+            "company_name": NaN,
+            "patent_count": 108
+        },
+        {
+            "company_name": "SONY GROUP CORPORATION",
+            "patent_count": 80
+        },
+        {
+            "company_name": "HITACHI, LTD.",
+            "patent_count": 73
+        },
+        {
+            "company_name": "Taiwan Semiconductor Manufacturing Company, Ltd.",
+            "patent_count": 61
+        },
+        {
+            "company_name": "Intel Corporation",
+            "patent_count": 59
+        },
+        {
+            "company_name": "MITSUBISHI ELECTRIC CORPORATION",
+            "patent_count": 58
+        },
+        {
+            "company_name": "Fujitsu Limited",
+            "patent_count": 58
+        }
+    ],
+    "trends": [
+        {
+            "year": 2018,
+            "count": 10000
+        }
+    ]
+}

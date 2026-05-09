@@ -1,0 +1,4 @@
+data/
+*.tsvdata/
+*.tsv
+__pycache__/
